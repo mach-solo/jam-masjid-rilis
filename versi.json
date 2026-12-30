@@ -1,7 +1,7 @@
 {
- "kode": 20,
- "versi": "2.0",
- "apk": "jam-masjid-2.0.apk",
- "sha": "d6eee591a30662480a0ef5d8685344d111e7b93b4311900923b134c547b4f4c4",
- "ket": "PIN admin bisa dikunci dari HP"
+ "kode": 21,
+ "versi": "2.1",
+ "apk": "jam-masjid-2.1.apk",
+ "sha": "e9fa0ac67bbf0eb473d94669ec8ec590a5dd1b318c329fcab8c4b2be330e131c",
+ "ket": "PIN admin hanya di HP. Catat PIN Anda di halaman Pengguna"
 }
