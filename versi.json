@@ -1,7 +1,7 @@
 {
- "kode": 24,
- "versi": "2.4",
- "apk": "jam-masjid-2.4.apk",
- "sha": "272e2978e37647fe17410f6fff1b73d2ebb50fd75f38a6a72a32e14922ad4222",
- "ket": "Lama menuju azan bisa diatur, tarhim selesai pas azan"
+ "kode": 25,
+ "versi": "2.5",
+ "apk": "jam-masjid-2.5.apk",
+ "sha": "09908e749d6d606de501cb1536ad980618b4454cdc4a82bf4537e829446cce2a",
+ "ket": "Lama menuju azan bisa diatur, tarhim selesai pas azan, contoh jadwal tarawih diperbaiki"
 }
