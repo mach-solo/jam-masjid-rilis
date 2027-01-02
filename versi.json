@@ -1,7 +1,7 @@
 {
- "kode": 22,
- "versi": "2.2",
- "apk": "jam-masjid-2.2.apk",
- "sha": "f3774398dcce90bfccb66004bbd1be4e7f758d946fc100ba42d2d763902c6180",
- "ket": "Sambungan HP ke TV lebih tahan putus"
+ "kode": 23,
+ "versi": "2.3",
+ "apk": "jam-masjid-2.3.apk",
+ "sha": "dea920ba8f676d5c7f5e8e62754d4b007a7bb4a5dadc67657d34ecc16c82da7b",
+ "ket": "Urutan layar azan, doa, menuju iqamah, iqamah, lalu salat"
 }
